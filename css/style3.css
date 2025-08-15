@@ -1,0 +1,84 @@
+body{
+    background-color: black;
+}
+.d1{
+    width: 25%;
+    height: 60%;
+    background-color: white;
+    
+    margin-left: 36%;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+.a{
+   color: rgba(128, 128, 128, 0.775);
+   text-align: center;
+}
+.b{
+    width: 45%;
+    height: 6%;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+.c{
+    width: 200px;
+    height: 90px;
+    margin-left: 43%;
+    margin-top: 30px;
+}
+.d{
+    text-align: center;
+}
+.a1{
+    margin-left: 14px;
+}
+.a3{
+    width: 27%;
+    height: 6%;
+    margin-left: 19px;
+    border-radius: 10px ;
+}
+.a4{
+    margin-left: 14px;
+}
+.b1{
+    width: 30%;
+    
+}
+.b2{
+    border-radius: 10px;
+    width: 95%;
+    height: 6%;
+    margin-top: 13px;
+    margin-left: 10px;
+}
+.b3{
+    margin-left: 10px;
+    color: rgba(128, 128, 128, 0.839);
+}
+.b4{
+    width: 32%;
+    height: 6%;
+    margin-left: 190px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    padding-left: 40px;
+}
+.b5{
+    margin-left: 240px;
+}
+.c1{
+    border: 2px solid black;
+    width: 35%;
+    margin-left: 10px;
+    border-radius: 10px;
+    height: 6%;
+    
+}
+.c2{
+    display: flex;
+}
+.gg{
+    color: rgba(128, 128, 128, 0.836);
+}

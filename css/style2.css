@@ -1,0 +1,79 @@
+.a{
+    color: black;
+    
+}
+.i1{
+    width: 5%;
+    height:3%;
+    margin-left: 60px;
+}
+.b{
+    margin-left: 560px;
+    width: 230px;
+    height: 40px;
+    
+}
+.c{
+    margin-left: 5px;
+    width: 230px;
+    height: 40px;
+}
+.d{
+    width: 50px;
+    height: 40px;
+    background-color: black;
+    color: orange;
+}
+.f{
+   margin-left: 10px;
+   font-size: 15px;
+   margin-top: 10px;
+   color: black;
+   
+}
+.d1{
+    display: flex;
+}
+.d2{
+   
+    
+    width: 73%;
+    height: 80%;
+    margin-top: 30px;
+    margin-left: 300px;
+}
+    
+.d3{
+    background-color: white;
+    width: 30%;
+    height: 35%;
+    margin-left: 200px;
+    
+}
+.g{
+ font-size: 25px;
+}
+.h{
+    width: 350px;
+    height: 40px;
+    margin-left: 30px;
+}
+.i{
+    margin-left: 250px;
+    width: 74px;
+    height: 30px;
+    background-color: black;
+    color: orange;
+}
+.ii{
+    width: 74px;
+    height: 30px;
+    background-color: black;
+    color: orange;
+}
+.bb{
+    padding-top: 200px;
+}
+body{
+    background-color: gray;
+}
